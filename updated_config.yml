@@ -1,0 +1,12 @@
+names:
+- Artillery
+- Missile
+- Radar
+- Rocket_Launcher
+- Soldier
+- Tank
+- Vehicle
+nc: 7
+test: D:\ML PROJECT , Military object identification system\KIIT-MiTA\test\images
+train: D:\ML PROJECT , Military object identification system\KIIT-MiTA\train\images
+val: D:\ML PROJECT , Military object identification system\KIIT-MiTA\valid\images

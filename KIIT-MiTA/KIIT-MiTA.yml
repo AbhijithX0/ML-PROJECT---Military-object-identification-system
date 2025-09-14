@@ -1,0 +1,12 @@
+names:
+  - Artillery
+  - Missile
+  - Radar
+  - Rocket_Launcher
+  - Soldier
+  - Tank
+  - Vehicle
+nc: 7
+train: /train/images
+val: /valid/images
+test: /test/images
